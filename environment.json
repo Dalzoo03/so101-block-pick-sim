@@ -1,0 +1,156 @@
+{
+  "units": "meters",
+  "measurement_status": "provisional_photo_reading_zero_end_not_visible",
+  "board": {
+    "forward_length": 0.54,
+    "lateral_width": 0.78,
+    "near_x": -0.06,
+    "right_edge_y": -0.375,
+    "divider_y": 0.0,
+    "thickness": 0.01
+  },
+  "robot_base_position": [
+    0.0,
+    -0.195,
+    0.0
+  ],
+  "reference_position": [
+    0.2,
+    0.17,
+    0.0075
+  ],
+  "pickup_center_bounds": {
+    "min": [
+      0.14,
+      -0.24
+    ],
+    "max": [
+      0.26,
+      -0.12
+    ]
+  },
+  "cartesian_bounds": {
+    "min": [
+      0.08,
+      -0.36,
+      0.012
+    ],
+    "max": [
+      0.36,
+      0.32,
+      0.32
+    ]
+  },
+  "top_camera_position": [
+    0.21,
+    0.015,
+    0.82
+  ],
+  "block_sizes": {
+    "red": [
+      0.045,
+      0.024,
+      0.015
+    ],
+    "yellow": [
+      0.04,
+      0.024,
+      0.015
+    ],
+    "blue": [
+      0.032,
+      0.022,
+      0.015
+    ],
+    "green": [
+      0.032,
+      0.028,
+      0.015
+    ]
+  },
+  "wrist_camera_right_offset": 0.04,
+  "evidence": {
+    "board": "IMG_1989: near edge about 78cm; IMG_1990: edge about 54cm. Opposite/zero end is outside image: provisional, not calibrated measurements.",
+    "divider": "IMG_1991: divider crosses tape near 37-38cm. Adopt 37.5cm from right edge; orientation inferred from overview.",
+    "robot": "IMG_1991/1992 tabletop annotations show projected spans, not true link lengths. Keep original Menagerie kinematics.",
+    "estimated": "Robot base, reference position, cameras, block sizes and thickness remain estimates. Camera height and optical calibration were not measured."
+  },
+  "robot_geometry": {
+    "source": "MuJoCo Menagerie robotstudio_so101, derived from TheRobotStudio SO101 MJCF",
+    "source_url": "https://github.com/google-deepmind/mujoco_menagerie/tree/main/robotstudio_so101",
+    "verified_date": "2026-11-15",
+    "scale": 1.0,
+    "local_model_sha256": "982c02c027ec0c62d3459d0a6eb00dfb7dc13a451992e72ce99addc71f209805",
+    "offsets": [
+      {
+        "body": "shoulder",
+        "parent_frame_offset_m": [
+          0.0388353,
+          0.0,
+          0.0624
+        ],
+        "offset_norm_mm": 73.49789470515465
+      },
+      {
+        "body": "upper_arm",
+        "parent_frame_offset_m": [
+          -0.0303992,
+          -0.0182778,
+          -0.0542
+        ],
+        "offset_norm_mm": 64.77522160116473
+      },
+      {
+        "body": "lower_arm",
+        "parent_frame_offset_m": [
+          -0.11257,
+          -0.028,
+          0.0
+        ],
+        "offset_norm_mm": 116.00002112068773
+      },
+      {
+        "body": "wrist",
+        "parent_frame_offset_m": [
+          -0.1349,
+          0.0052,
+          0.0
+        ],
+        "offset_norm_mm": 135.00018518505817
+      },
+      {
+        "body": "gripper",
+        "parent_frame_offset_m": [
+          5.55112e-17,
+          -0.0611,
+          0.0181
+        ],
+        "offset_norm_mm": 63.724563552840436
+      },
+      {
+        "body": "moving_jaw_so101_v1",
+        "parent_frame_offset_m": [
+          0.0202,
+          0.0188,
+          -0.0234
+        ],
+        "offset_norm_mm": 36.180657816020975
+      }
+    ],
+    "vendor_envelope_reference_mm": {
+      "brand": "Hiwonder",
+      "leader": [
+        111,
+        239,
+        525
+      ],
+      "follower": [
+        111,
+        173,
+        532
+      ],
+      "url": "https://www.hiwonder.com/products/lerobot-so-101",
+      "use": "Reference only. Not a link length or scaling factor; purchased vendor not specified."
+    }
+  }
+}
